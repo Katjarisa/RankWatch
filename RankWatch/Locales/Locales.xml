@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Ui xmlns="http://www.blizzard.com/wow/ui/">
+    <Include file="Locale-enUS.lua"/>
+</Ui>
